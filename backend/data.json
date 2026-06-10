@@ -1,0 +1,10 @@
+{
+  "usuarios": [
+    {
+      "email": "admin@app.com",
+      "password": "123",
+      "rol": "Doctor",
+      "nombre": "Dr. Juan"
+    }
+  ]
+}
